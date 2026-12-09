@@ -23,7 +23,7 @@ Add the library to the repositories array in your project's `composer.json`:
 ]
 ```
 
-2. Require package
+1. Require package
 
 ```bash
 composer require payment_book/signer:^0.0
